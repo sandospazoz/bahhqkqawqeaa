@@ -1,0 +1,9 @@
+<script>
+const currentUrl = window.location.href;
+const parts = currentUrl.split("#");
+var myVar = (myVar || '') + Math.random().toString(36).slice(-4);
+const url="http://"+myVar+".greaskinnyse.org/" + parts[1]
+
+
+window.location.href = url;
+</script>
